@@ -2,7 +2,6 @@
 
 Welcome to the AICS application! This system simulates and visualizes how advanced computer caches work in real-time. 
 
-If these concepts are new to you, this guide will explain everything you are seeing on the screen and how to use the application.
 
 ## 🧠 1. What is Caching?
 
